@@ -42,7 +42,12 @@ Las posibles combinaciones al sumar dos bits son:
 * 1+1=10
  * **EJEMPLO:**
 
+![imagen9](https://raw.githubusercontent.com/crystianc30/deberfc-2019/master/imagen9.png)
 
+Operamos como en el sistema decimal: comenzamos a sumar desde la derecha, en nuestro ejemplo, 1+1=10, entonces escribimos 0 en la fila del resultado y llevamos 1 (este 1 se lama "Arrastre"). A continuación se suma el acareo a la siguiente columna: 1+0+0=1, y seguimos hasta terminar todas las columnas (exactamente como en decimal).
 
+**EJERCICIOS.**
 
+![imagen10](https://raw.githubusercontent.com/crystianc30/deberfc-2019/master/imagen10.png)
 
+![imagen11](https://raw.githubusercontent.com/crystianc30/deberfc-2019/master/imagen11.png)
