@@ -9,8 +9,6 @@
 
 ![TFG](https://raw.githubusercontent.com/crystianc30/deberfc-2019/master/imagen2.png)
 
-## 2.Algoritmos prientados a datos:
 
-* Los algoritmos planteados en la parte 1 de la tarea, convertirlos en algoritmos de datos cómo se los explica en la presentación de clase, slide 18.
 
 
