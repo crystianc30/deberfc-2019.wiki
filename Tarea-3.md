@@ -9,4 +9,8 @@ T e quedará una sucesión conformada por ceros y unos pero ese no será el núm
 
   * **EJEMPLOS:**
 
+![imagen3](https://raw.githubusercontent.com/crystianc30/deberfc-2019/master/imagen3.png)
+
+**EJERCICIOS.**
+
 
