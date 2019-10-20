@@ -51,3 +51,30 @@ Operamos como en el sistema decimal: comenzamos a sumar desde la derecha, en nue
 ![imagen10](https://raw.githubusercontent.com/crystianc30/deberfc-2019/master/imagen10.png)
 
 ![imagen11](https://raw.githubusercontent.com/crystianc30/deberfc-2019/master/imagen11.png)
+
+* **Resta de numeros binarios**
+
+El algoritmo de la resta en binario es elmismo que en el sistema decimal. Pero conviene repasar la operación de restar en decimal para comprender la operación binaria, que es mas sencilla. Los términos que intervienen en la resta se llaman minuendi, sustraendo y diferencia.
+
+Las restas básicas son: 0-0, 1-0 y 1-1.
+* 0-0=0
+* 1-0=1
+* 1-1=0
+* 0-1= _**no cabe o se pide préstamo al próximo.**_
+La resta 0-1 se resuelve, igual que en el sistema decimal, tomando una unidad prestada de la posición siguiente: 10-1=1 y me llevo 1, lo que equivale a decir en decimal, 2-1=1. Esa unidad prestada debe devolverse, sumandola, a la posición siguiente.
+* **EJEMPLO:**
+
+![h](https://raw.githubusercontent.com/crystianc30/deberfc-2019/master/imagen112.png)
+
+EJERCICIOS.
+
+
+
+
+
+
+
+
+
+
+
