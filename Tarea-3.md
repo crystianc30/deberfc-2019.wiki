@@ -15,4 +15,6 @@ T e quedará una sucesión conformada por ceros y unos pero ese no será el núm
 
 ![iamgen4](https://raw.githubusercontent.com/crystianc30/deberfc-2019/master/imagen4.png)
 ![imagen5](https://raw.githubusercontent.com/crystianc30/deberfc-2019/master/imagen5.png)
-
+* **Conversión de binario a decimal.**
+Si tenemos el número binario 1 0 0 0 0 1 1 0 1 1 y queremos saber cuál es si equivalente en la notación decimal, debemos escribir las potencias de dos.
+De derecha a izquierda, comenzamos por 2ˆ0, luego 2ˆ1, 2ˆ2, 2ˆ3, etc.
