@@ -101,6 +101,17 @@ Vamos a dividir 1 0 0 0 1 0 0 1 0 (247) entre 1 1 0 1 (13).
 
 ![fgaggh](https://raw.githubusercontent.com/crystianc30/deberfc-2019/master/imagen17.png)
 
+**BIBLIOGRAFIA:**
+
+_https://educar.doncomos.com/convertir-binario-decimal_
+
+_https://www.yoopit.com/convertir-de-decimal-a-binario_
+
+_http://centros.edu.xunta.es/iesmanuelchamosolamas/electricidade/fotos/numeracion.htm_
+
+
+
+
 
 
 
