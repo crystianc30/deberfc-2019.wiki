@@ -1,0 +1,12 @@
+# Tarea 3
+## INVESTIGACIÓN:
+### Sistemas de numeración.
+Se conoce como un sistema de numeración a un conjunto finito de símbolos que se emplea con algún método para asignarles numerales, o símbolos numéricos, a los números.
+
+* **Conversión de decimal a binario.**
+Una vez que tengas el nnúmero decimal que tienes que transformar a binario, deberas comenzar a dividirlo entre 2 todas la veces que sea posible. De esta forma, tus resultados siempre tendran como resto 0 o 1. El resto será 0 cuando el dividendo sea par y será 1 cuando el mismo sea impar.
+T e quedará una sucesión conformada por ceros y unos pero ese no será el número binario que corresponde, sino que deberas colocarlos en el orden inverso, es decir, situando como primer cifra al último resultado obtenido y luego los restos desde el último hasta el primero.
+
+  * **EJEMPLOS:**
+
+
