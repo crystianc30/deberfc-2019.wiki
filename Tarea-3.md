@@ -89,6 +89,18 @@ Multipliquemos 1 0 1 1 0 por 1 0 0 1
 
 ![ghhw](https://raw.githubusercontent.com/crystianc30/deberfc-2019/master/imagen16.png)
 
+* **División de números binarios.**
+La división en binario es igual a la decimal, la única diferencia es que a la hora de hacer las rectas, dentro de la división, estas deben ser realizados en binario.
+* 0/0=0
+* 0/1=0
+* 1/0=0
+* 1/1=1
+
+* **EJEMPLO:**
+Vamos a dividir 1 0 0 0 1 0 0 1 0 (247) entre 1 1 0 1 (13).
+
+
+
 
 
 
