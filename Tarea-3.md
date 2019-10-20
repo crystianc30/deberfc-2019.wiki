@@ -99,7 +99,7 @@ La división en binario es igual a la decimal, la única diferencia es que a la 
 * **EJEMPLO:**
 Vamos a dividir 1 0 0 0 1 0 0 1 0 (247) entre 1 1 0 1 (13).
 
-
+![fgaggh](https://raw.githubusercontent.com/crystianc30/deberfc-2019/master/imagen17.png)
 
 
 
