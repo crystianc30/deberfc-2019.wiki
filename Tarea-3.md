@@ -71,7 +71,26 @@ EJERCICIOS.
 ![fgag](https://raw.githubusercontent.com/crystianc30/deberfc-2019/master/imagen13.png)
 
 * **Producto de números binarios.**
-El algoritmo del p´roducto en binario es igual que en números decimales;aunque se lleva
+El algoritmo del p´roducto en binario es igual que en números decimales;aunque se lleva a cabo con más sencillez, ya que el 0 multiplicado por cualquier número da 0, y el 1 es el elemento neutro del producto.
+
+* **EJEMPLO:*
+
+Multipliquemos 1 0 1 1 0 por 1 0 0 1
+
+![imagen14](https://raw.githubusercontent.com/crystianc30/deberfc-2019/master/imagen14.png)
+
+**EJERCICIOS.**
+
+1. Multipliquemos 1 1 0 1 por 0 0 1
+
+![fge](https://raw.githubusercontent.com/crystianc30/deberfc-2019/master/imagen15.png)
+
+2. Multipliquemos 1 0 1 0 1 1 por 1 0 0 0 1
+
+![ghhw](https://raw.githubusercontent.com/crystianc30/deberfc-2019/master/imagen16.png)
+
+
+
 
 
 
