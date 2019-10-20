@@ -31,6 +31,18 @@ El segundo paso es escribir debajo el número binario colocando cada cifra en el
 ![iamgen7](https://raw.githubusercontent.com/crystianc30/deberfc-2019/master/imagen7.png)
 
 ![imagen8](https://raw.githubusercontent.com/crystianc30/deberfc-2019/master/imagen8.png)
+### Operaciones con números binarios.
+
+* **Suma de números binarios.**
+
+Las posibles combinaciones al sumar dos bits son:
+* 0+0=0
+* 0+1=1
+* 1+0=1
+* 1+1=10
+ * **EJEMPLO:**
+
+
 
 
 
