@@ -24,4 +24,8 @@ El segundo paso es escribir debajo el número binario colocando cada cifra en el
 
 * **EJEMPLOS:**
 
+![imagen6](https://raw.githubusercontent.com/crystianc30/deberfc-2019/master/imagen6.png)
+
+**EJERCICIOS.**
+
 
