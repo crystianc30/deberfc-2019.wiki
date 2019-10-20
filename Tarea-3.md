@@ -28,4 +28,7 @@ El segundo paso es escribir debajo el número binario colocando cada cifra en el
 
 **EJERCICIOS.**
 
+![iamgen7](https://raw.githubusercontent.com/crystianc30/deberfc-2019/master/imagen7.png)
+
+
 
