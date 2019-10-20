@@ -13,4 +13,6 @@ T e quedará una sucesión conformada por ceros y unos pero ese no será el núm
 
 **EJERCICIOS.**
 
+![iamgen4](https://raw.githubusercontent.com/crystianc30/deberfc-2019/master/imagen4.png)
+
 
