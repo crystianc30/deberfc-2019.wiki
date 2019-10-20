@@ -68,6 +68,10 @@ La resta 0-1 se resuelve, igual que en el sistema decimal, tomando una unidad pr
 
 EJERCICIOS.
 
+![fgag](https://raw.githubusercontent.com/crystianc30/deberfc-2019/master/imagen13.png)
+
+* **Producto de números binarios.**
+El algoritmo del p´roducto en binario es igual que en números decimales;aunque se lleva
 
 
 
